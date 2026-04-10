@@ -1,0 +1,9 @@
+joblib
+pandas
+numpy
+scikit_learn
+matplotlib
+seaborn
+plotly
+
+
